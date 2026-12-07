@@ -1,0 +1,6 @@
+Sokoban - Proyecto2Prog2
+Abrir la carpeta raiz como proyecto Gradle. Ejecutar lwjgl3:run (Windows: gradlew.bat lwjgl3:run).
+Se conserva el launcher LWJGL3 original, core/src y los paquetes DatosUser y Persistencia.
+Pruebas: javac del modelo y persistencia; registro, login, tres partidas, borrado, reutilizacion de espacio, movimiento, deshacer, victoria de nivel 1 y construccion de niveles 2-5: OK.
+Compilacion grafica pendiente: el entorno no pudo descargar Gradle (UnknownHostException). No se ha ejecutado OpenGL.
+Limitaciones: guardado por progreso de nivel, no por posicion exacta de cajas; audio y avatares provisionales generados; traducciones y pantallas necesitan prueba visual; no se verificaron soluciones completas de niveles 2-5. La configuracion de Gradle y versiones originales se conservan.
