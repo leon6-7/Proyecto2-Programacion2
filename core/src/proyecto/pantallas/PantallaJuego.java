@@ -104,7 +104,9 @@ public class PantallaJuego extends PantallaBase {
                 batch,
                 t("Vidas: ", "Lives: ") + juego.getVidas() + "   " + t("Fallos: ", "Errors: ")
                         + juego.getFallos() + "   " + t("Tiempo: ", "Time: ") + juego.getTiempo() + "   "
-                        + t("Movimientos: ", "Moves: ") + juego.getMovimientos(),
+                        + t("Movimientos: ", "Moves: ")
+                        + juego.getMovimientos() + " / "
+                        + juego.getNivel().getLimiteMovimientos(),
                 20,
                 515);
         for (int f = 0; f < mapa.length; f++)

@@ -103,6 +103,7 @@ public class JuegoApp extends Game {
     public void create() {
         recursos = new GestorRecursos();
         recursos.cargar();
+
         hiloAudio.start();
         pista("musica/menu.mp3");
         abrir(new PantallaLogin(this));

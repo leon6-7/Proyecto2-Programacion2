@@ -33,7 +33,7 @@ public class Usuario implements Serializable {
     }
 
     public void setNombre(String nombre) {
-        this.nombre = nombre;
+            this.nombre = nombre;
     }
 
     public String getAvatar() {

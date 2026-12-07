@@ -112,9 +112,6 @@ public class PantallaEstadisticas extends Formulario {
     private Table tarjeta(String nombre, String valor) {
         Table tarjeta = new Table();
 
-        tarjeta.setBackground(
-            skin.newDrawable("pixel", panel));
-
         Label cantidad = new Label(valor, skin);
         cantidad.setFontScale(1.5f);
         cantidad.setColor(Color.WHITE);
@@ -217,8 +214,6 @@ public class PantallaEstadisticas extends Formulario {
 
         Table contenedor = new Table();
 
-        contenedor.setBackground(
-            skin.newDrawable("pixel", oscuro));
 
         Label titulo = new Label(nombre, skin);
         titulo.setColor(Color.WHITE);
